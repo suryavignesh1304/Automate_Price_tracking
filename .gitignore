@@ -1,0 +1,79 @@
+
+# Frontend dependencies
+/frontend/node_modules
+/frontend/.pnp
+/frontend/.pnp.js
+
+# Frontend testing
+/frontend/coverage
+
+# Frontend production
+/frontend/build
+
+# Frontend misc
+/frontend/.DS_Store
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+# Frontend logs
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+
+# Frontend IDE
+/frontend/.idea
+/frontend/.vscode
+/frontend/*.swp
+/frontend/*.swo
+
+# Frontend cache
+/frontend/.cache
+/frontend/.eslintcache
+
+# Frontend environment variables
+/frontend/.env
+
+# Backend dependencies
+/backend/__pycache__/
+/backend/*.py[cod]
+/backend/*$py.class
+/backend/venv/
+/backend/env/
+/backend/.env
+
+# Backend distribution/packaging
+/backend/dist/
+/backend/build/
+/backend/*.egg-info/
+/backend/*.egg
+
+# Backend testing
+/backend/.pytest_cache/
+/backend/.coverage
+/backend/htmlcov/
+
+# Backend logs
+/backend/*.log
+
+# Backend local development
+/backend/.python-version
+/backend/.env.local
+/backend/.env.development
+/backend/.env.test
+/backend/.env.production
+
+# Backend IDE
+/backend/.idea/
+/backend/.vscode/
+/backend/*.swp
+/backend/*.swo
+
+# Backend misc
+/backend/.DS_Store
+/backend/*.sqlite3
+/backend/*.db
+
+# Backend documentation
+/backend/docs/_build/

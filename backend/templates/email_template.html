@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Price Drop Alert</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+    .container {
+      max-width: 600px;
+      margin: 20px auto;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    .header {
+      background-color: #007bff;
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .content {
+      padding: 20px;
+      color: #333333;
+    }
+    .content h2 {
+      font-size: 20px;
+      margin-top: 0;
+    }
+    .content p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .product-details {
+      border: 1px solid #e0e0e0;
+      border-radius: 4px;
+      padding: 15px;
+      margin: 15px 0;
+      background-color: #f9f9f9;
+    }
+    .product-details p {
+      margin: 5px 0;
+    }
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #28a745;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 16px;
+      margin: 15px 0;
+    }
+    .button:hover {
+      background-color: #218838;
+    }
+    .footer {
+      background-color: #f4f4f4;
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+      color: #777777;
+    }
+    @media only screen and (max-width: 600px) {
+      .container {
+        margin: 10px;
+      }
+      .header h1 {
+        font-size: 20px;
+      }
+      .content h2 {
+        font-size: 18px;
+      }
+      .button {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Price Drop Alert!</h1>
+    </div>
+    <div class="content">
+      <h2>Your Tracked Product Has Dropped in Price</h2>
+      <p>Great news! The price of <strong>$product_name</strong> has dropped to <strong>$current_price</strong>, which is at or below your desired price of <strong>$desired_price</strong>.</p>
+      <div class="product-details">
+        <p><strong>Product:</strong> $product_name</p>
+        <p><strong>Current Price:</strong> $current_price</p>
+        <p><strong>Desired Price:</strong> $desired_price</p>
+        <p><strong>Product URL:</strong> <a href="$product_url">$product_url</a></p>
+      </div>
+      <a href="$product_url" class="button">View Product Now</a>
+      <p>Don't miss out on this deal! Click the button above to visit the product page.</p>
+    </div>
+    <div class="footer">
+      <p>Price Tracker © 2025 | <a href="http://localhost:3000">Manage Your Alerts</a></p>
+    </div>
+  </div>
+</body>
+</html>
